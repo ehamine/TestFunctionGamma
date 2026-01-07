@@ -1,0 +1,1665 @@
+[
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Table 19 occupée avec 2 personnes"
+      },
+      {
+        "role": "assistant",
+        "content": null,
+        "tool_calls": [
+          {
+            "type": "function",
+            "function": {
+              "name": "update_table_status",
+              "arguments": {
+                "table_number": 19,
+                "new_status": "occupée",
+                "guest_count": 2
+              }
+            }
+          }
+        ]
+      }
+    ],
+    "metadata": {
+      "language": "fr",
+      "function": "update_table_status"
+    }
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Vérifie la table 12"
+      },
+      {
+        "role": "assistant",
+        "content": null,
+        "tool_calls": [
+          {
+            "type": "function",
+            "function": {
+              "name": "check_table_status",
+              "arguments": {
+                "table_number": 12
+              }
+            }
+          }
+        ]
+      }
+    ],
+    "metadata": {
+      "language": "fr",
+      "function": "check_table_status"
+    }
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "On a encore du poulet?"
+      },
+      {
+        "role": "assistant",
+        "content": null,
+        "tool_calls": [
+          {
+            "type": "function",
+            "function": {
+              "name": "check_inventory",
+              "arguments": {
+                "ingredient_name": "poulet"
+              }
+            }
+          }
+        ]
+      }
+    ],
+    "metadata": {
+      "language": "en",
+      "function": "check_inventory"
+    }
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Montre-moi le menu"
+      },
+      {
+        "role": "assistant",
+        "content": null,
+        "tool_calls": [
+          {
+            "type": "function",
+            "function": {
+              "name": "get_menu_item",
+              "arguments": {}
+            }
+          }
+        ]
+      }
+    ],
+    "metadata": {
+      "language": "en",
+      "function": "get_menu_item"
+    }
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Combien de personnes à la table 4?"
+      },
+      {
+        "role": "assistant",
+        "content": null,
+        "tool_calls": [
+          {
+            "type": "function",
+            "function": {
+              "name": "check_table_status",
+              "arguments": {
+                "table_number": 4
+              }
+            }
+          }
+        ]
+      }
+    ],
+    "metadata": {
+      "language": "fr",
+      "function": "check_table_status"
+    }
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Qu'est-ce qu'on a comme plats?"
+      },
+      {
+        "role": "assistant",
+        "content": null,
+        "tool_calls": [
+          {
+            "type": "function",
+            "function": {
+              "name": "get_menu_item",
+              "arguments": {
+                "category": "plats"
+              }
+            }
+          }
+        ]
+      }
+    ],
+    "metadata": {
+      "language": "fr",
+      "function": "get_menu_item"
+    }
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Liste des boissons"
+      },
+      {
+        "role": "assistant",
+        "content": null,
+        "tool_calls": [
+          {
+            "type": "function",
+            "function": {
+              "name": "get_menu_item",
+              "arguments": {
+                "category": "boissons"
+              }
+            }
+          }
+        ]
+      }
+    ],
+    "metadata": {
+      "language": "fr",
+      "function": "get_menu_item"
+    }
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Table 16: 3 Thé à la menthe"
+      },
+      {
+        "role": "assistant",
+        "content": null,
+        "tool_calls": [
+          {
+            "type": "function",
+            "function": {
+              "name": "add_order",
+              "arguments": {
+                "table_number": 16,
+                "item_name": "Thé à la menthe",
+                "quantity": 3
+              }
+            }
+          }
+        ]
+      }
+    ],
+    "metadata": {
+      "language": "fr",
+      "function": "add_order"
+    }
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Table 4: 2 Atay (bien cuit)"
+      },
+      {
+        "role": "assistant",
+        "content": null,
+        "tool_calls": [
+          {
+            "type": "function",
+            "function": {
+              "name": "add_order",
+              "arguments": {
+                "table_number": 4,
+                "item_name": "Atay",
+                "quantity": 2,
+                "special_instructions": "bien cuit"
+              }
+            }
+          }
+        ]
+      }
+    ],
+    "metadata": {
+      "language": "fr",
+      "function": "add_order"
+    }
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Le Jus d'orange c'est combien?"
+      },
+      {
+        "role": "assistant",
+        "content": null,
+        "tool_calls": [
+          {
+            "type": "function",
+            "function": {
+              "name": "get_menu_item",
+              "arguments": {
+                "item_name": "Jus d'orange"
+              }
+            }
+          }
+        ]
+      }
+    ],
+    "metadata": {
+      "language": "en",
+      "function": "get_menu_item"
+    }
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Les entrées disponibles"
+      },
+      {
+        "role": "assistant",
+        "content": null,
+        "tool_calls": [
+          {
+            "type": "function",
+            "function": {
+              "name": "get_menu_item",
+              "arguments": {
+                "category": "entrées"
+              }
+            }
+          }
+        ]
+      }
+    ],
+    "metadata": {
+      "language": "fr",
+      "function": "get_menu_item"
+    }
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Passe 4 Thé à la menthe pour la table 5"
+      },
+      {
+        "role": "assistant",
+        "content": null,
+        "tool_calls": [
+          {
+            "type": "function",
+            "function": {
+              "name": "add_order",
+              "arguments": {
+                "table_number": 5,
+                "item_name": "Thé à la menthe",
+                "quantity": 4
+              }
+            }
+          }
+        ]
+      }
+    ],
+    "metadata": {
+      "language": "fr",
+      "function": "add_order"
+    }
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Ajoute 3 Jus d'orange frais table 19"
+      },
+      {
+        "role": "assistant",
+        "content": null,
+        "tool_calls": [
+          {
+            "type": "function",
+            "function": {
+              "name": "add_order",
+              "arguments": {
+                "table_number": 19,
+                "item_name": "Jus d'orange frais",
+                "quantity": 3
+              }
+            }
+          }
+        ]
+      }
+    ],
+    "metadata": {
+      "language": "fr",
+      "function": "add_order"
+    }
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Is table 18 free?"
+      },
+      {
+        "role": "assistant",
+        "content": null,
+        "tool_calls": [
+          {
+            "type": "function",
+            "function": {
+              "name": "check_table_status",
+              "arguments": {
+                "table_number": 18
+              }
+            }
+          }
+        ]
+      }
+    ],
+    "metadata": {
+      "language": "en",
+      "function": "check_table_status"
+    }
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "kifach table 15?"
+      },
+      {
+        "role": "assistant",
+        "content": null,
+        "tool_calls": [
+          {
+            "type": "function",
+            "function": {
+              "name": "check_table_status",
+              "arguments": {
+                "table_number": 15
+              }
+            }
+          }
+        ]
+      }
+    ],
+    "metadata": {
+      "language": "ar",
+      "function": "check_table_status"
+    }
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "table 19 bghaw 3 Jus d'orange"
+      },
+      {
+        "role": "assistant",
+        "content": null,
+        "tool_calls": [
+          {
+            "type": "function",
+            "function": {
+              "name": "add_order",
+              "arguments": {
+                "table_number": 19,
+                "item_name": "Jus d'orange",
+                "quantity": 3
+              }
+            }
+          }
+        ]
+      }
+    ],
+    "metadata": {
+      "language": "ar",
+      "function": "add_order"
+    }
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "La table 13 prend 3 Salade marocaine, attention extra sauce"
+      },
+      {
+        "role": "assistant",
+        "content": null,
+        "tool_calls": [
+          {
+            "type": "function",
+            "function": {
+              "name": "add_order",
+              "arguments": {
+                "table_number": 13,
+                "item_name": "Salade marocaine",
+                "quantity": 3,
+                "special_instructions": "extra sauce"
+              }
+            }
+          }
+        ]
+      }
+    ],
+    "metadata": {
+      "language": "en",
+      "function": "add_order"
+    }
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "État du stock"
+      },
+      {
+        "role": "assistant",
+        "content": null,
+        "tool_calls": [
+          {
+            "type": "function",
+            "function": {
+              "name": "check_inventory",
+              "arguments": {}
+            }
+          }
+        ]
+      }
+    ],
+    "metadata": {
+      "language": "en",
+      "function": "check_inventory"
+    }
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Table 9: 5 Tajine poulet (sans oignons)"
+      },
+      {
+        "role": "assistant",
+        "content": null,
+        "tool_calls": [
+          {
+            "type": "function",
+            "function": {
+              "name": "add_order",
+              "arguments": {
+                "table_number": 9,
+                "item_name": "Tajine poulet",
+                "quantity": 5,
+                "special_instructions": "sans oignons"
+              }
+            }
+          }
+        ]
+      }
+    ],
+    "metadata": {
+      "language": "fr",
+      "function": "add_order"
+    }
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Affiche le menu"
+      },
+      {
+        "role": "assistant",
+        "content": null,
+        "tool_calls": [
+          {
+            "type": "function",
+            "function": {
+              "name": "get_menu_item",
+              "arguments": {}
+            }
+          }
+        ]
+      }
+    ],
+    "metadata": {
+      "language": "ar",
+      "function": "get_menu_item"
+    }
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "La table 2 devient réservée"
+      },
+      {
+        "role": "assistant",
+        "content": null,
+        "tool_calls": [
+          {
+            "type": "function",
+            "function": {
+              "name": "update_table_status",
+              "arguments": {
+                "table_number": 2,
+                "new_status": "réservée"
+              }
+            }
+          }
+        ]
+      }
+    ],
+    "metadata": {
+      "language": "fr",
+      "function": "update_table_status"
+    }
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "La table 5 prend 3 Brochettes"
+      },
+      {
+        "role": "assistant",
+        "content": null,
+        "tool_calls": [
+          {
+            "type": "function",
+            "function": {
+              "name": "add_order",
+              "arguments": {
+                "table_number": 5,
+                "item_name": "Brochettes",
+                "quantity": 3
+              }
+            }
+          }
+        ]
+      }
+    ],
+    "metadata": {
+      "language": "fr",
+      "function": "add_order"
+    }
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "La table 3 est libre?"
+      },
+      {
+        "role": "assistant",
+        "content": null,
+        "tool_calls": [
+          {
+            "type": "function",
+            "function": {
+              "name": "check_table_status",
+              "arguments": {
+                "table_number": 3
+              }
+            }
+          }
+        ]
+      }
+    ],
+    "metadata": {
+      "language": "fr",
+      "function": "check_table_status"
+    }
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Vérifie l'inventaire"
+      },
+      {
+        "role": "assistant",
+        "content": null,
+        "tool_calls": [
+          {
+            "type": "function",
+            "function": {
+              "name": "check_inventory",
+              "arguments": {}
+            }
+          }
+        ]
+      }
+    ],
+    "metadata": {
+      "language": "ar",
+      "function": "check_inventory"
+    }
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Donne-moi les plats"
+      },
+      {
+        "role": "assistant",
+        "content": null,
+        "tool_calls": [
+          {
+            "type": "function",
+            "function": {
+              "name": "get_menu_item",
+              "arguments": {
+                "category": "plats"
+              }
+            }
+          }
+        ]
+      }
+    ],
+    "metadata": {
+      "language": "en",
+      "function": "get_menu_item"
+    }
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Stock de oranges?"
+      },
+      {
+        "role": "assistant",
+        "content": null,
+        "tool_calls": [
+          {
+            "type": "function",
+            "function": {
+              "name": "check_inventory",
+              "arguments": {
+                "ingredient_name": "oranges"
+              }
+            }
+          }
+        ]
+      }
+    ],
+    "metadata": {
+      "language": "fr",
+      "function": "check_inventory"
+    }
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Donne-moi le statut de table 17"
+      },
+      {
+        "role": "assistant",
+        "content": null,
+        "tool_calls": [
+          {
+            "type": "function",
+            "function": {
+              "name": "check_table_status",
+              "arguments": {
+                "table_number": 17
+              }
+            }
+          }
+        ]
+      }
+    ],
+    "metadata": {
+      "language": "fr",
+      "function": "check_table_status"
+    }
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Affiche le menu"
+      },
+      {
+        "role": "assistant",
+        "content": null,
+        "tool_calls": [
+          {
+            "type": "function",
+            "function": {
+              "name": "get_menu_item",
+              "arguments": {}
+            }
+          }
+        ]
+      }
+    ],
+    "metadata": {
+      "language": "en",
+      "function": "get_menu_item"
+    }
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Qu'est-ce qu'on a au menu?"
+      },
+      {
+        "role": "assistant",
+        "content": null,
+        "tool_calls": [
+          {
+            "type": "function",
+            "function": {
+              "name": "get_menu_item",
+              "arguments": {}
+            }
+          }
+        ]
+      }
+    ],
+    "metadata": {
+      "language": "ar",
+      "function": "get_menu_item"
+    }
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Add 5 Harira to table 20"
+      },
+      {
+        "role": "assistant",
+        "content": null,
+        "tool_calls": [
+          {
+            "type": "function",
+            "function": {
+              "name": "add_order",
+              "arguments": {
+                "table_number": 20,
+                "item_name": "Harira",
+                "quantity": 5
+              }
+            }
+          }
+        ]
+      }
+    ],
+    "metadata": {
+      "language": "en",
+      "function": "add_order"
+    }
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Libère la table 4"
+      },
+      {
+        "role": "assistant",
+        "content": null,
+        "tool_calls": [
+          {
+            "type": "function",
+            "function": {
+              "name": "update_table_status",
+              "arguments": {
+                "table_number": 4,
+                "new_status": "à_nettoyer"
+              }
+            }
+          }
+        ]
+      }
+    ],
+    "metadata": {
+      "language": "fr",
+      "function": "update_table_status"
+    }
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Ajoute 2 Avocado smoothie à la table 15"
+      },
+      {
+        "role": "assistant",
+        "content": null,
+        "tool_calls": [
+          {
+            "type": "function",
+            "function": {
+              "name": "add_order",
+              "arguments": {
+                "table_number": 15,
+                "item_name": "Avocado smoothie",
+                "quantity": 2
+              }
+            }
+          }
+        ]
+      }
+    ],
+    "metadata": {
+      "language": "fr",
+      "function": "add_order"
+    }
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Order 3 Café for table 13"
+      },
+      {
+        "role": "assistant",
+        "content": null,
+        "tool_calls": [
+          {
+            "type": "function",
+            "function": {
+              "name": "add_order",
+              "arguments": {
+                "table_number": 13,
+                "item_name": "Café",
+                "quantity": 3
+              }
+            }
+          }
+        ]
+      }
+    ],
+    "metadata": {
+      "language": "en",
+      "function": "add_order"
+    }
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Cuisine pour ORD_1004"
+      },
+      {
+        "role": "assistant",
+        "content": null,
+        "tool_calls": [
+          {
+            "type": "function",
+            "function": {
+              "name": "send_to_kitchen",
+              "arguments": {
+                "order_id": "ORD_1004",
+                "priority": "normal"
+              }
+            }
+          }
+        ]
+      }
+    ],
+    "metadata": {
+      "language": "fr",
+      "function": "send_to_kitchen"
+    }
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Commande de 1 Tajine pour la table 3"
+      },
+      {
+        "role": "assistant",
+        "content": null,
+        "tool_calls": [
+          {
+            "type": "function",
+            "function": {
+              "name": "add_order",
+              "arguments": {
+                "table_number": 3,
+                "item_name": "Tajine",
+                "quantity": 1
+              }
+            }
+          }
+        ]
+      }
+    ],
+    "metadata": {
+      "language": "fr",
+      "function": "add_order"
+    }
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "La commande ORD_1031 est prête pour la cuisine"
+      },
+      {
+        "role": "assistant",
+        "content": null,
+        "tool_calls": [
+          {
+            "type": "function",
+            "function": {
+              "name": "send_to_kitchen",
+              "arguments": {
+                "order_id": "ORD_1031",
+                "priority": "normal"
+              }
+            }
+          }
+        ]
+      }
+    ],
+    "metadata": {
+      "language": "fr",
+      "function": "send_to_kitchen"
+    }
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Donne-moi les desserts"
+      },
+      {
+        "role": "assistant",
+        "content": null,
+        "tool_calls": [
+          {
+            "type": "function",
+            "function": {
+              "name": "get_menu_item",
+              "arguments": {
+                "category": "desserts"
+              }
+            }
+          }
+        ]
+      }
+    ],
+    "metadata": {
+      "language": "ar",
+      "function": "get_menu_item"
+    }
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Montre-moi le Thé à la menthe"
+      },
+      {
+        "role": "assistant",
+        "content": null,
+        "tool_calls": [
+          {
+            "type": "function",
+            "function": {
+              "name": "get_menu_item",
+              "arguments": {
+                "item_name": "Thé à la menthe"
+              }
+            }
+          }
+        ]
+      }
+    ],
+    "metadata": {
+      "language": "ar",
+      "function": "get_menu_item"
+    }
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "L'addition pour table 15"
+      },
+      {
+        "role": "assistant",
+        "content": null,
+        "tool_calls": [
+          {
+            "type": "function",
+            "function": {
+              "name": "check_table_status",
+              "arguments": {
+                "table_number": 15
+              }
+            }
+          }
+        ]
+      }
+    ],
+    "metadata": {
+      "language": "fr",
+      "function": "check_table_status"
+    }
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "table 18 wella réservée"
+      },
+      {
+        "role": "assistant",
+        "content": null,
+        "tool_calls": [
+          {
+            "type": "function",
+            "function": {
+              "name": "update_table_status",
+              "arguments": {
+                "table_number": 18,
+                "new_status": "réservée"
+              }
+            }
+          }
+        ]
+      }
+    ],
+    "metadata": {
+      "language": "ar",
+      "function": "update_table_status"
+    }
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "table 7 bghat 1 Brochettes"
+      },
+      {
+        "role": "assistant",
+        "content": null,
+        "tool_calls": [
+          {
+            "type": "function",
+            "function": {
+              "name": "add_order",
+              "arguments": {
+                "table_number": 7,
+                "item_name": "Brochettes",
+                "quantity": 1
+              }
+            }
+          }
+        ]
+      }
+    ],
+    "metadata": {
+      "language": "ar",
+      "function": "add_order"
+    }
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Stock faible?"
+      },
+      {
+        "role": "assistant",
+        "content": null,
+        "tool_calls": [
+          {
+            "type": "function",
+            "function": {
+              "name": "check_inventory",
+              "arguments": {
+                "low_stock_only": true
+              }
+            }
+          }
+        ]
+      }
+    ],
+    "metadata": {
+      "language": "en",
+      "function": "check_inventory"
+    }
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "La table 14 est maintenant à_nettoyer"
+      },
+      {
+        "role": "assistant",
+        "content": null,
+        "tool_calls": [
+          {
+            "type": "function",
+            "function": {
+              "name": "update_table_status",
+              "arguments": {
+                "table_number": 14,
+                "new_status": "à_nettoyer"
+              }
+            }
+          }
+        ]
+      }
+    ],
+    "metadata": {
+      "language": "fr",
+      "function": "update_table_status"
+    }
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Qu'est-ce qui manque?"
+      },
+      {
+        "role": "assistant",
+        "content": null,
+        "tool_calls": [
+          {
+            "type": "function",
+            "function": {
+              "name": "check_inventory",
+              "arguments": {
+                "low_stock_only": true
+              }
+            }
+          }
+        ]
+      }
+    ],
+    "metadata": {
+      "language": "ar",
+      "function": "check_inventory"
+    }
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Quels ingrédients sont en rupture?"
+      },
+      {
+        "role": "assistant",
+        "content": null,
+        "tool_calls": [
+          {
+            "type": "function",
+            "function": {
+              "name": "check_inventory",
+              "arguments": {
+                "low_stock_only": true
+              }
+            }
+          }
+        ]
+      }
+    ],
+    "metadata": {
+      "language": "fr",
+      "function": "check_inventory"
+    }
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Quels ingrédients sont en rupture?"
+      },
+      {
+        "role": "assistant",
+        "content": null,
+        "tool_calls": [
+          {
+            "type": "function",
+            "function": {
+              "name": "check_inventory",
+              "arguments": {
+                "low_stock_only": true
+              }
+            }
+          }
+        ]
+      }
+    ],
+    "metadata": {
+      "language": "fr",
+      "function": "check_inventory"
+    }
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Commande de 5 Pizza margherita pour la table 17"
+      },
+      {
+        "role": "assistant",
+        "content": null,
+        "tool_calls": [
+          {
+            "type": "function",
+            "function": {
+              "name": "add_order",
+              "arguments": {
+                "table_number": 17,
+                "item_name": "Pizza margherita",
+                "quantity": 5
+              }
+            }
+          }
+        ]
+      }
+    ],
+    "metadata": {
+      "language": "fr",
+      "function": "add_order"
+    }
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "La commande ORD_1032 est prête pour la cuisine"
+      },
+      {
+        "role": "assistant",
+        "content": null,
+        "tool_calls": [
+          {
+            "type": "function",
+            "function": {
+              "name": "send_to_kitchen",
+              "arguments": {
+                "order_id": "ORD_1032",
+                "priority": "normal"
+              }
+            }
+          }
+        ]
+      }
+    ],
+    "metadata": {
+      "language": "fr",
+      "function": "send_to_kitchen"
+    }
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Table 7: 5 Salade de fruits (sans sel)"
+      },
+      {
+        "role": "assistant",
+        "content": null,
+        "tool_calls": [
+          {
+            "type": "function",
+            "function": {
+              "name": "add_order",
+              "arguments": {
+                "table_number": 7,
+                "item_name": "Salade de fruits",
+                "quantity": 5,
+                "special_instructions": "sans sel"
+              }
+            }
+          }
+        ]
+      }
+    ],
+    "metadata": {
+      "language": "fr",
+      "function": "add_order"
+    }
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Table 15 is now occupée"
+      },
+      {
+        "role": "assistant",
+        "content": null,
+        "tool_calls": [
+          {
+            "type": "function",
+            "function": {
+              "name": "update_table_status",
+              "arguments": {
+                "table_number": 15,
+                "new_status": "occupée"
+              }
+            }
+          }
+        ]
+      }
+    ],
+    "metadata": {
+      "language": "en",
+      "function": "update_table_status"
+    }
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "What's the status of table 7?"
+      },
+      {
+        "role": "assistant",
+        "content": null,
+        "tool_calls": [
+          {
+            "type": "function",
+            "function": {
+              "name": "check_table_status",
+              "arguments": {
+                "table_number": 7
+              }
+            }
+          }
+        ]
+      }
+    ],
+    "metadata": {
+      "language": "en",
+      "function": "check_table_status"
+    }
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Libère la table 5"
+      },
+      {
+        "role": "assistant",
+        "content": null,
+        "tool_calls": [
+          {
+            "type": "function",
+            "function": {
+              "name": "update_table_status",
+              "arguments": {
+                "table_number": 5,
+                "new_status": "libre"
+              }
+            }
+          }
+        ]
+      }
+    ],
+    "metadata": {
+      "language": "fr",
+      "function": "update_table_status"
+    }
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Enregistre 4 Harira pour table 1"
+      },
+      {
+        "role": "assistant",
+        "content": null,
+        "tool_calls": [
+          {
+            "type": "function",
+            "function": {
+              "name": "add_order",
+              "arguments": {
+                "table_number": 1,
+                "item_name": "Harira",
+                "quantity": 4
+              }
+            }
+          }
+        ]
+      }
+    ],
+    "metadata": {
+      "language": "fr",
+      "function": "add_order"
+    }
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "chuf table 8"
+      },
+      {
+        "role": "assistant",
+        "content": null,
+        "tool_calls": [
+          {
+            "type": "function",
+            "function": {
+              "name": "check_table_status",
+              "arguments": {
+                "table_number": 8
+              }
+            }
+          }
+        ]
+      }
+    ],
+    "metadata": {
+      "language": "ar",
+      "function": "check_table_status"
+    }
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Table 16 veut 5 Briouates"
+      },
+      {
+        "role": "assistant",
+        "content": null,
+        "tool_calls": [
+          {
+            "type": "function",
+            "function": {
+              "name": "add_order",
+              "arguments": {
+                "table_number": 16,
+                "item_name": "Briouates",
+                "quantity": 5
+              }
+            }
+          }
+        ]
+      }
+    ],
+    "metadata": {
+      "language": "fr",
+      "function": "add_order"
+    }
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Pour la table 14, 3 Cornes de gazelle"
+      },
+      {
+        "role": "assistant",
+        "content": null,
+        "tool_calls": [
+          {
+            "type": "function",
+            "function": {
+              "name": "add_order",
+              "arguments": {
+                "table_number": 14,
+                "item_name": "Cornes de gazelle",
+                "quantity": 3
+              }
+            }
+          }
+        ]
+      }
+    ],
+    "metadata": {
+      "language": "fr",
+      "function": "add_order"
+    }
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Les plats disponibles"
+      },
+      {
+        "role": "assistant",
+        "content": null,
+        "tool_calls": [
+          {
+            "type": "function",
+            "function": {
+              "name": "get_menu_item",
+              "arguments": {
+                "category": "plats"
+              }
+            }
+          }
+        ]
+      }
+    ],
+    "metadata": {
+      "language": "en",
+      "function": "get_menu_item"
+    }
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Order 4 Briouates for table 19"
+      },
+      {
+        "role": "assistant",
+        "content": null,
+        "tool_calls": [
+          {
+            "type": "function",
+            "function": {
+              "name": "add_order",
+              "arguments": {
+                "table_number": 19,
+                "item_name": "Briouates",
+                "quantity": 4
+              }
+            }
+          }
+        ]
+      }
+    ],
+    "metadata": {
+      "language": "en",
+      "function": "add_order"
+    }
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Set table 6 to réservée"
+      },
+      {
+        "role": "assistant",
+        "content": null,
+        "tool_calls": [
+          {
+            "type": "function",
+            "function": {
+              "name": "update_table_status",
+              "arguments": {
+                "table_number": 6,
+                "new_status": "réservée"
+              }
+            }
+          }
+        ]
+      }
+    ],
+    "metadata": {
+      "language": "en",
+      "function": "update_table_status"
+    }
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "La table 18 devient libre"
+      },
+      {
+        "role": "assistant",
+        "content": null,
+        "tool_calls": [
+          {
+            "type": "function",
+            "function": {
+              "name": "update_table_status",
+              "arguments": {
+                "table_number": 18,
+                "new_status": "libre"
+              }
+            }
+          }
+        ]
+      }
+    ],
+    "metadata": {
+      "language": "fr",
+      "function": "update_table_status"
+    }
+  }
+]

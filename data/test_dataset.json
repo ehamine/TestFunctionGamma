@@ -1,0 +1,827 @@
+[
+  {
+    "test_id": "SIMPLE_FR_001",
+    "category": "simple_command",
+    "input": "Ajoute 2 pizzas margherita à la table 5",
+    "language": "fr",
+    "expected_functions": ["add_order"],
+    "expected_params": {"table_number": 5, "item_name": "Pizza margherita", "quantity": 2}
+  },
+  {
+    "test_id": "SIMPLE_FR_002",
+    "category": "simple_command",
+    "input": "Table 3 veut un tajine poulet",
+    "language": "fr",
+    "expected_functions": ["add_order"],
+    "expected_params": {"table_number": 3, "item_name": "Tajine poulet", "quantity": 1}
+  },
+  {
+    "test_id": "SIMPLE_FR_003",
+    "category": "simple_command",
+    "input": "Commande de 3 thés à la menthe pour la table 7",
+    "language": "fr",
+    "expected_functions": ["add_order"],
+    "expected_params": {"table_number": 7, "item_name": "Thé à la menthe", "quantity": 3}
+  },
+  {
+    "test_id": "SIMPLE_FR_004",
+    "category": "simple_command",
+    "input": "La table 8 prend un couscous royal",
+    "language": "fr",
+    "expected_functions": ["add_order"],
+    "expected_params": {"table_number": 8, "item_name": "Couscous royal", "quantity": 1}
+  },
+  {
+    "test_id": "SIMPLE_FR_005",
+    "category": "simple_command",
+    "input": "Ajoute une harira à la table 6",
+    "language": "fr",
+    "expected_functions": ["add_order"],
+    "expected_params": {"table_number": 6, "item_name": "Harira", "quantity": 1}
+  },
+  {
+    "test_id": "SIMPLE_FR_006",
+    "category": "simple_command",
+    "input": "Table 10 commande 2 briouates",
+    "language": "fr",
+    "expected_functions": ["add_order"],
+    "expected_params": {"table_number": 10, "item_name": "Briouates", "quantity": 2}
+  },
+  {
+    "test_id": "SIMPLE_FR_007",
+    "category": "simple_command",
+    "input": "4 jus d'orange pour la table 12",
+    "language": "fr",
+    "expected_functions": ["add_order"],
+    "expected_params": {"table_number": 12, "item_name": "Jus d'orange frais", "quantity": 4}
+  },
+  {
+    "test_id": "SIMPLE_FR_008",
+    "category": "simple_command",
+    "input": "Une pastilla pour la table 9",
+    "language": "fr",
+    "expected_functions": ["add_order"],
+    "expected_params": {"table_number": 9, "item_name": "Pastilla", "quantity": 1}
+  },
+  {
+    "test_id": "SIMPLE_FR_009",
+    "category": "simple_command",
+    "input": "Table 7 veut 2 brochettes mixtes",
+    "language": "fr",
+    "expected_functions": ["add_order"],
+    "expected_params": {"table_number": 7, "item_name": "Brochettes mixtes", "quantity": 2}
+  },
+  {
+    "test_id": "SIMPLE_FR_010",
+    "category": "simple_command",
+    "input": "3 cafés pour la table 11",
+    "language": "fr",
+    "expected_functions": ["add_order"],
+    "expected_params": {"table_number": 11, "item_name": "Café", "quantity": 3}
+  },
+  {
+    "test_id": "SIMPLE_FR_011",
+    "category": "simple_command",
+    "input": "Table 4: pizza margherita sans olives",
+    "language": "fr",
+    "expected_functions": ["add_order"],
+    "expected_params": {"table_number": 4, "item_name": "Pizza margherita", "quantity": 1, "special_instructions": "sans olives"}
+  },
+  {
+    "test_id": "SIMPLE_FR_012",
+    "category": "simple_command",
+    "input": "2 tajines pour table 6, un sans citron",
+    "language": "fr",
+    "expected_functions": ["add_order"],
+    "expected_params": {"table_number": 6, "item_name": "Tajine poulet", "quantity": 2, "special_instructions": "un sans citron"}
+  },
+  {
+    "test_id": "SIMPLE_FR_013",
+    "category": "simple_command",
+    "input": "Salade marocaine pour la table 5",
+    "language": "fr",
+    "expected_functions": ["add_order"],
+    "expected_params": {"table_number": 5, "item_name": "Salade marocaine", "quantity": 1}
+  },
+  {
+    "test_id": "SIMPLE_FR_014",
+    "category": "simple_command",
+    "input": "2 cornes de gazelle table 8",
+    "language": "fr",
+    "expected_functions": ["add_order"],
+    "expected_params": {"table_number": 8, "item_name": "Cornes de gazelle", "quantity": 2}
+  },
+  {
+    "test_id": "SIMPLE_FR_015",
+    "category": "simple_command",
+    "input": "Un avocado smoothie pour table 10",
+    "language": "fr",
+    "expected_functions": ["add_order"],
+    "expected_params": {"table_number": 10, "item_name": "Avocado smoothie", "quantity": 1}
+  },
+  {
+    "test_id": "SIMPLE_AR_001",
+    "category": "simple_command",
+    "input": "zid jouj pizza l table khamsa",
+    "language": "ar",
+    "expected_functions": ["add_order"],
+    "expected_params": {"table_number": 5, "item_name": "Pizza margherita", "quantity": 2}
+  },
+  {
+    "test_id": "SIMPLE_AR_002",
+    "category": "simple_command",
+    "input": "table telta bghat tajine djaj",
+    "language": "ar",
+    "expected_functions": ["add_order"],
+    "expected_params": {"table_number": 3, "item_name": "Tajine poulet", "quantity": 1}
+  },
+  {
+    "test_id": "SIMPLE_AR_003",
+    "category": "simple_command",
+    "input": "Table setta bghat couscous",
+    "language": "ar",
+    "expected_functions": ["add_order"],
+    "expected_params": {"table_number": 6, "item_name": "Couscous royal", "quantity": 1}
+  },
+  {
+    "test_id": "SIMPLE_AR_004",
+    "category": "simple_command",
+    "input": "tlata atay l table sbaa",
+    "language": "ar",
+    "expected_functions": ["add_order"],
+    "expected_params": {"table_number": 7, "item_name": "Thé à la menthe", "quantity": 3}
+  },
+  {
+    "test_id": "SIMPLE_AR_005",
+    "category": "simple_command",
+    "input": "jouj harira l table tmanya",
+    "language": "ar",
+    "expected_functions": ["add_order"],
+    "expected_params": {"table_number": 8, "item_name": "Harira", "quantity": 2}
+  },
+  {
+    "test_id": "SIMPLE_EN_001",
+    "category": "simple_command",
+    "input": "Add 2 margherita pizzas to table 5",
+    "language": "en",
+    "expected_functions": ["add_order"],
+    "expected_params": {"table_number": 5, "item_name": "Pizza margherita", "quantity": 2}
+  },
+  {
+    "test_id": "SIMPLE_EN_002",
+    "category": "simple_command",
+    "input": "Table 3 wants a chicken tajine",
+    "language": "en",
+    "expected_functions": ["add_order"],
+    "expected_params": {"table_number": 3, "item_name": "Tajine poulet", "quantity": 1}
+  },
+  {
+    "test_id": "SIMPLE_EN_003",
+    "category": "simple_command",
+    "input": "Order 3 mint teas for table 7",
+    "language": "en",
+    "expected_functions": ["add_order"],
+    "expected_params": {"table_number": 7, "item_name": "Thé à la menthe", "quantity": 3}
+  },
+  {
+    "test_id": "SIMPLE_EN_004",
+    "category": "simple_command",
+    "input": "Table 8 would like a royal couscous",
+    "language": "en",
+    "expected_functions": ["add_order"],
+    "expected_params": {"table_number": 8, "item_name": "Couscous royal", "quantity": 1}
+  },
+  {
+    "test_id": "SIMPLE_EN_005",
+    "category": "simple_command",
+    "input": "2 fresh orange juices for table 12",
+    "language": "en",
+    "expected_functions": ["add_order"],
+    "expected_params": {"table_number": 12, "item_name": "Jus d'orange frais", "quantity": 2}
+  },
+  {
+    "test_id": "SIMPLE_MIX_001",
+    "category": "simple_command",
+    "input": "Table 5 bghat pizza margherita sans olives please",
+    "language": "mixed",
+    "expected_functions": ["add_order"],
+    "expected_params": {"table_number": 5, "item_name": "Pizza margherita", "quantity": 1, "special_instructions": "sans olives"}
+  },
+  {
+    "test_id": "SIMPLE_MIX_002",
+    "category": "simple_command",
+    "input": "Zid 2 chicken tajine table seven",
+    "language": "mixed",
+    "expected_functions": ["add_order"],
+    "expected_params": {"table_number": 7, "item_name": "Tajine poulet", "quantity": 2}
+  },
+  {
+    "test_id": "SIMPLE_MIX_003",
+    "category": "simple_command",
+    "input": "Table 9 bghaw 3 thés s'il vous plaît",
+    "language": "mixed",
+    "expected_functions": ["add_order"],
+    "expected_params": {"table_number": 9, "item_name": "Thé à la menthe", "quantity": 3}
+  },
+  {
+    "test_id": "SIMPLE_FR_016",
+    "category": "simple_command",
+    "input": "Une salade de fruits pour la table 14",
+    "language": "fr",
+    "expected_functions": ["add_order"],
+    "expected_params": {"table_number": 14, "item_name": "Salade de fruits", "quantity": 1}
+  },
+  {
+    "test_id": "SIMPLE_FR_017",
+    "category": "simple_command",
+    "input": "Chebakia pour la table 15",
+    "language": "fr",
+    "expected_functions": ["add_order"],
+    "expected_params": {"table_number": 15, "item_name": "Chebakia", "quantity": 1}
+  },
+  {
+    "test_id": "MULTI_001",
+    "category": "multi_intent",
+    "input": "Ajoute 2 pizzas à la table 5 et vérifie le statut de la table 7",
+    "language": "fr",
+    "expected_functions": ["add_order", "check_table_status"],
+    "expected_params": {}
+  },
+  {
+    "test_id": "MULTI_002",
+    "category": "multi_intent",
+    "input": "C'est quoi le prix du tajine et il reste combien de poulet?",
+    "language": "fr",
+    "expected_functions": ["get_menu_item", "check_inventory"],
+    "expected_params": {}
+  },
+  {
+    "test_id": "MULTI_003",
+    "category": "multi_intent",
+    "input": "Table 3 prend un couscous et marque la table 4 comme libre",
+    "language": "fr",
+    "expected_functions": ["add_order", "update_table_status"],
+    "expected_params": {}
+  },
+  {
+    "test_id": "MULTI_004",
+    "category": "multi_intent",
+    "input": "Ajoute 2 pizzas table 5, vérifie le stock de mozzarella",
+    "language": "fr",
+    "expected_functions": ["add_order", "check_inventory"],
+    "expected_params": {}
+  },
+  {
+    "test_id": "MULTI_005",
+    "category": "multi_intent",
+    "input": "Montre-moi les desserts et vérifie la table 8",
+    "language": "fr",
+    "expected_functions": ["get_menu_item", "check_table_status"],
+    "expected_params": {}
+  },
+  {
+    "test_id": "MULTI_006",
+    "category": "multi_intent",
+    "input": "Commande de 3 thés table 6 et vérifie si la table 10 est libre",
+    "language": "fr",
+    "expected_functions": ["add_order", "check_table_status"],
+    "expected_params": {}
+  },
+  {
+    "test_id": "MULTI_007",
+    "category": "multi_intent",
+    "input": "Marque table 16 comme libre et table 1 comme occupée avec 4 personnes",
+    "language": "fr",
+    "expected_functions": ["update_table_status", "update_table_status"],
+    "expected_params": {}
+  },
+  {
+    "test_id": "MULTI_008",
+    "category": "multi_intent",
+    "input": "Vérifie le stock de tomates et de menthe",
+    "language": "fr",
+    "expected_functions": ["check_inventory", "check_inventory"],
+    "expected_params": {}
+  },
+  {
+    "test_id": "MULTI_009",
+    "category": "multi_intent",
+    "input": "C'est quoi le statut de la table 7 et de la table 8?",
+    "language": "fr",
+    "expected_functions": ["check_table_status", "check_table_status"],
+    "expected_params": {}
+  },
+  {
+    "test_id": "MULTI_010",
+    "category": "multi_intent",
+    "input": "Ajoute un tajine table 6, un couscous table 7, et 2 thés table 8",
+    "language": "fr",
+    "expected_functions": ["add_order", "add_order", "add_order"],
+    "expected_params": {}
+  },
+  {
+    "test_id": "MULTI_011",
+    "category": "multi_intent",
+    "input": "Prix de la pastilla et temps de préparation du couscous",
+    "language": "fr",
+    "expected_functions": ["get_menu_item", "get_menu_item"],
+    "expected_params": {}
+  },
+  {
+    "test_id": "MULTI_012",
+    "category": "multi_intent",
+    "input": "Quels ingrédients sont en rupture et montre les entrées",
+    "language": "fr",
+    "expected_functions": ["check_inventory", "get_menu_item"],
+    "expected_params": {}
+  },
+  {
+    "test_id": "MULTI_013",
+    "category": "multi_intent",
+    "input": "La table 5 est libre? Si oui, marque-la comme occupée avec 3 personnes",
+    "language": "fr",
+    "expected_functions": ["check_table_status", "update_table_status"],
+    "expected_params": {}
+  },
+  {
+    "test_id": "MULTI_014",
+    "category": "multi_intent",
+    "input": "Check table 5 and add 2 pizzas",
+    "language": "en",
+    "expected_functions": ["check_table_status", "add_order"],
+    "expected_params": {}
+  },
+  {
+    "test_id": "MULTI_015",
+    "category": "multi_intent",
+    "input": "Table 6 bghat couscous w zid atay l table 7",
+    "language": "ar",
+    "expected_functions": ["add_order", "add_order"],
+    "expected_params": {}
+  },
+  {
+    "test_id": "MULTI_016",
+    "category": "multi_intent",
+    "input": "Vérifie table 10, ajoute 2 pizzas et vérifie le stock",
+    "language": "fr",
+    "expected_functions": ["check_table_status", "add_order", "check_inventory"],
+    "expected_params": {}
+  },
+  {
+    "test_id": "MULTI_017",
+    "category": "multi_intent",
+    "input": "Liste les boissons et les desserts disponibles",
+    "language": "fr",
+    "expected_functions": ["get_menu_item", "get_menu_item"],
+    "expected_params": {}
+  },
+  {
+    "test_id": "MULTI_018",
+    "category": "multi_intent",
+    "input": "Marque tables 16, 17, 18 comme libres",
+    "language": "fr",
+    "expected_functions": ["update_table_status", "update_table_status", "update_table_status"],
+    "expected_params": {}
+  },
+  {
+    "test_id": "MULTI_019",
+    "category": "multi_intent",
+    "input": "Combien de poulet et de mozzarella en stock?",
+    "language": "fr",
+    "expected_functions": ["check_inventory", "check_inventory"],
+    "expected_params": {}
+  },
+  {
+    "test_id": "MULTI_020",
+    "category": "multi_intent",
+    "input": "Ajoute pizza table 5 et tajine table 6 sans olives",
+    "language": "fr",
+    "expected_functions": ["add_order", "add_order"],
+    "expected_params": {}
+  },
+  {
+    "test_id": "MULTI_021",
+    "category": "multi_intent",
+    "input": "Table 7 veut 2 brochettes et la table 8 veut une pastilla",
+    "language": "fr",
+    "expected_functions": ["add_order", "add_order"],
+    "expected_params": {}
+  },
+  {
+    "test_id": "MULTI_022",
+    "category": "multi_intent",
+    "input": "C'est quoi le prix des entrées et des plats?",
+    "language": "fr",
+    "expected_functions": ["get_menu_item", "get_menu_item"],
+    "expected_params": {}
+  },
+  {
+    "test_id": "MULTI_023",
+    "category": "multi_intent",
+    "input": "Vérifie la table 9 et ajoute ce qu'ils ont commandé en cuisine",
+    "language": "fr",
+    "expected_functions": ["check_table_status"],
+    "expected_params": {}
+  },
+  {
+    "test_id": "MULTI_024",
+    "category": "multi_intent",
+    "input": "Stock de tomates, olives et poulet",
+    "language": "fr",
+    "expected_functions": ["check_inventory", "check_inventory", "check_inventory"],
+    "expected_params": {}
+  },
+  {
+    "test_id": "MULTI_025",
+    "category": "multi_intent",
+    "input": "Statut de toutes les tables occupées",
+    "language": "fr",
+    "expected_functions": ["check_table_status"],
+    "expected_params": {}
+  },
+  {
+    "test_id": "INFO_001",
+    "category": "info_query",
+    "input": "C'est quoi le statut de la table 7?",
+    "language": "fr",
+    "expected_functions": ["check_table_status"],
+    "expected_params": {"table_number": 7}
+  },
+  {
+    "test_id": "INFO_002",
+    "category": "info_query",
+    "input": "Montre-moi le menu complet",
+    "language": "fr",
+    "expected_functions": ["get_menu_item"],
+    "expected_params": {}
+  },
+  {
+    "test_id": "INFO_003",
+    "category": "info_query",
+    "input": "Quels desserts sont disponibles?",
+    "language": "fr",
+    "expected_functions": ["get_menu_item"],
+    "expected_params": {"category": "desserts"}
+  },
+  {
+    "test_id": "INFO_004",
+    "category": "info_query",
+    "input": "Il reste combien de mozzarella?",
+    "language": "fr",
+    "expected_functions": ["check_inventory"],
+    "expected_params": {"ingredient_name": "Mozzarella"}
+  },
+  {
+    "test_id": "INFO_005",
+    "category": "info_query",
+    "input": "La table 5 est occupée ou libre?",
+    "language": "fr",
+    "expected_functions": ["check_table_status"],
+    "expected_params": {"table_number": 5}
+  },
+  {
+    "test_id": "INFO_006",
+    "category": "info_query",
+    "input": "C'est quoi le prix du couscous royal?",
+    "language": "fr",
+    "expected_functions": ["get_menu_item"],
+    "expected_params": {"item_name": "Couscous royal"}
+  },
+  {
+    "test_id": "INFO_007",
+    "category": "info_query",
+    "input": "Liste-moi tous les plats disponibles",
+    "language": "fr",
+    "expected_functions": ["get_menu_item"],
+    "expected_params": {"category": "plats"}
+  },
+  {
+    "test_id": "INFO_008",
+    "category": "info_query",
+    "input": "Quels ingrédients sont en rupture de stock?",
+    "language": "fr",
+    "expected_functions": ["check_inventory"],
+    "expected_params": {"low_stock_only": true}
+  },
+  {
+    "test_id": "INFO_009",
+    "category": "info_query",
+    "input": "Combien de personnes à la table 10?",
+    "language": "fr",
+    "expected_functions": ["check_table_status"],
+    "expected_params": {"table_number": 10}
+  },
+  {
+    "test_id": "INFO_010",
+    "category": "info_query",
+    "input": "Quelles sont les entrées au menu?",
+    "language": "fr",
+    "expected_functions": ["get_menu_item"],
+    "expected_params": {"category": "entrées"}
+  },
+  {
+    "test_id": "INFO_011",
+    "category": "info_query",
+    "input": "Il reste du poulet?",
+    "language": "fr",
+    "expected_functions": ["check_inventory"],
+    "expected_params": {"ingredient_name": "Poulet"}
+  },
+  {
+    "test_id": "INFO_012",
+    "category": "info_query",
+    "input": "Quelles boissons avez-vous?",
+    "language": "fr",
+    "expected_functions": ["get_menu_item"],
+    "expected_params": {"category": "boissons"}
+  },
+  {
+    "test_id": "INFO_013",
+    "category": "info_query",
+    "input": "La table 12 a commandé quoi?",
+    "language": "fr",
+    "expected_functions": ["check_table_status"],
+    "expected_params": {"table_number": 12}
+  },
+  {
+    "test_id": "INFO_014",
+    "category": "info_query",
+    "input": "C'est combien le tajine?",
+    "language": "fr",
+    "expected_functions": ["get_menu_item"],
+    "expected_params": {"item_name": "Tajine poulet"}
+  },
+  {
+    "test_id": "INFO_015",
+    "category": "info_query",
+    "input": "Stock de menthe fraîche?",
+    "language": "fr",
+    "expected_functions": ["check_inventory"],
+    "expected_params": {"ingredient_name": "Menthe fraîche"}
+  },
+  {
+    "test_id": "INFO_016",
+    "category": "info_query",
+    "input": "What's on the menu?",
+    "language": "en",
+    "expected_functions": ["get_menu_item"],
+    "expected_params": {}
+  },
+  {
+    "test_id": "INFO_017",
+    "category": "info_query",
+    "input": "Is table 6 available?",
+    "language": "en",
+    "expected_functions": ["check_table_status"],
+    "expected_params": {"table_number": 6}
+  },
+  {
+    "test_id": "INFO_018",
+    "category": "info_query",
+    "input": "Chhal tajine?",
+    "language": "ar",
+    "expected_functions": ["get_menu_item"],
+    "expected_params": {"item_name": "Tajine poulet"}
+  },
+  {
+    "test_id": "INFO_019",
+    "category": "info_query",
+    "input": "Addition de la table 11",
+    "language": "fr",
+    "expected_functions": ["check_table_status"],
+    "expected_params": {"table_number": 11}
+  },
+  {
+    "test_id": "INFO_020",
+    "category": "info_query",
+    "input": "Y a-t-il des tables libres?",
+    "language": "fr",
+    "expected_functions": ["check_table_status"],
+    "expected_params": {}
+  },
+  {
+    "test_id": "EDGE_001",
+    "category": "edge_case",
+    "input": "Table 5 veut du poulet",
+    "language": "fr",
+    "expected_functions": ["add_order"],
+    "expected_params": {"table_number": 5},
+    "notes": "Ambiguïté: tajine poulet ou brochettes?"
+  },
+  {
+    "test_id": "EDGE_002",
+    "category": "edge_case",
+    "input": "Ajoute un tajine",
+    "language": "fr",
+    "expected_functions": [],
+    "expected_params": {},
+    "notes": "Quelle table? Devrait demander clarification"
+  },
+  {
+    "test_id": "EDGE_003",
+    "category": "edge_case",
+    "input": "Vérifie le stock",
+    "language": "fr",
+    "expected_functions": ["check_inventory"],
+    "expected_params": {},
+    "notes": "Pas d'ingrédient spécifique"
+  },
+  {
+    "test_id": "EDGE_004",
+    "category": "edge_case",
+    "input": "Ajoute 5 pizzas Hawaii à la table 3",
+    "language": "fr",
+    "expected_functions": ["add_order"],
+    "expected_params": {"table_number": 3, "item_name": "Pizza Hawaii", "quantity": 5},
+    "notes": "Pizza Hawaii n'existe pas au menu"
+  },
+  {
+    "test_id": "EDGE_005",
+    "category": "edge_case",
+    "input": "Table 100 prend un couscous",
+    "language": "fr",
+    "expected_functions": ["add_order"],
+    "expected_params": {"table_number": 100},
+    "notes": "Table 100 n'existe pas"
+  },
+  {
+    "test_id": "EDGE_006",
+    "category": "edge_case",
+    "input": "Commande de -2 thés",
+    "language": "fr",
+    "expected_functions": [],
+    "expected_params": {},
+    "notes": "Quantité négative invalide"
+  },
+  {
+    "test_id": "EDGE_007",
+    "category": "edge_case",
+    "input": "Je pense que la table 7 aimerait peut-être commander un tajine ou un couscous",
+    "language": "fr",
+    "expected_functions": [],
+    "expected_params": {},
+    "notes": "Formulation incertaine"
+  },
+  {
+    "test_id": "EDGE_008",
+    "category": "edge_case",
+    "input": "Est-ce qu'on pourrait éventuellement ajouter genre 2 ou 3 pizzas à la table 5?",
+    "language": "fr",
+    "expected_functions": ["add_order"],
+    "expected_params": {"table_number": 5, "item_name": "Pizza margherita"},
+    "notes": "Quantité ambiguë (2 ou 3)"
+  },
+  {
+    "test_id": "EDGE_009",
+    "category": "edge_case",
+    "input": "Ajoute 0 pizzas à la table 5",
+    "language": "fr",
+    "expected_functions": [],
+    "expected_params": {},
+    "notes": "Quantité 0 invalide"
+  },
+  {
+    "test_id": "EDGE_010",
+    "category": "edge_case",
+    "input": "Marque la table 5 comme reservee",
+    "language": "fr",
+    "expected_functions": ["update_table_status"],
+    "expected_params": {"table_number": 5, "new_status": "réservée"},
+    "notes": "Typo dans 'reservee' (sans accent)"
+  },
+  {
+    "test_id": "EDGE_011",
+    "category": "edge_case",
+    "input": "Table 7 veut un plat",
+    "language": "fr",
+    "expected_functions": [],
+    "expected_params": {},
+    "notes": "Quel plat? Trop vague"
+  },
+  {
+    "test_id": "EDGE_012",
+    "category": "edge_case",
+    "input": "Ajoute quelque chose à la table 8",
+    "language": "fr",
+    "expected_functions": [],
+    "expected_params": {},
+    "notes": "Quoi? Trop vague"
+  },
+  {
+    "test_id": "EDGE_013",
+    "category": "edge_case",
+    "input": "La table 21 veut un tajine",
+    "language": "fr",
+    "expected_functions": ["add_order"],
+    "expected_params": {"table_number": 21},
+    "notes": "Table 21 n'existe pas (max 20)"
+  },
+  {
+    "test_id": "EDGE_014",
+    "category": "edge_case",
+    "input": "Envoie toutes les commandes en cuisine",
+    "language": "fr",
+    "expected_functions": ["send_to_kitchen"],
+    "expected_params": {},
+    "notes": "Pas d'order_id spécifique"
+  },
+  {
+    "test_id": "EDGE_015",
+    "category": "edge_case",
+    "input": "Libère toutes les tables",
+    "language": "fr",
+    "expected_functions": ["update_table_status"],
+    "expected_params": {},
+    "notes": "Devrait mettre à jour plusieurs tables"
+  },
+  {
+    "test_id": "CONV_001",
+    "category": "conversational",
+    "input": "Oui, fais-le",
+    "language": "fr",
+    "expected_functions": [],
+    "expected_params": {},
+    "notes": "Nécessite contexte de conversation précédente"
+  },
+  {
+    "test_id": "CONV_002",
+    "category": "conversational",
+    "input": "Et pour la table d'à côté?",
+    "language": "fr",
+    "expected_functions": [],
+    "expected_params": {},
+    "notes": "Référence contextuelle"
+  },
+  {
+    "test_id": "CONV_003",
+    "category": "conversational",
+    "input": "Pareil pour eux",
+    "language": "fr",
+    "expected_functions": [],
+    "expected_params": {},
+    "notes": "Référence à une commande précédente"
+  },
+  {
+    "test_id": "CONV_004",
+    "category": "conversational",
+    "input": "Non, je voulais dire table 8, pas 7",
+    "language": "fr",
+    "expected_functions": [],
+    "expected_params": {},
+    "notes": "Correction de contexte"
+  },
+  {
+    "test_id": "CONV_005",
+    "category": "conversational",
+    "input": "Change ça en 3 pizzas au lieu de 2",
+    "language": "fr",
+    "expected_functions": [],
+    "expected_params": {},
+    "notes": "Modification de commande précédente"
+  },
+  {
+    "test_id": "CONV_006",
+    "category": "conversational",
+    "input": "C'est bon, valide",
+    "language": "fr",
+    "expected_functions": [],
+    "expected_params": {},
+    "notes": "Confirmation"
+  },
+  {
+    "test_id": "CONV_007",
+    "category": "conversational",
+    "input": "OK, envoie",
+    "language": "fr",
+    "expected_functions": [],
+    "expected_params": {},
+    "notes": "Confirmation d'envoi en cuisine"
+  },
+  {
+    "test_id": "CONV_008",
+    "category": "conversational",
+    "input": "Annule ça",
+    "language": "fr",
+    "expected_functions": [],
+    "expected_params": {},
+    "notes": "Annulation sans contexte"
+  },
+  {
+    "test_id": "CONV_009",
+    "category": "conversational",
+    "input": "Ajoute la même chose pour la table 10",
+    "language": "fr",
+    "expected_functions": [],
+    "expected_params": {},
+    "notes": "Référence à commande précédente"
+  },
+  {
+    "test_id": "CONV_010",
+    "category": "conversational",
+    "input": "Et un dessert aussi",
+    "language": "fr",
+    "expected_functions": [],
+    "expected_params": {},
+    "notes": "Ajout contextuel"
+  }
+]

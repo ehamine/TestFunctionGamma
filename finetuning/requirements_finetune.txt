@@ -1,0 +1,24 @@
+# Requirements pour le fine-tuning de FunctionGemma
+# Exécuter sur Google Colab ou machine avec GPU
+
+# Core
+torch>=2.1.0
+transformers>=4.36.0
+datasets>=2.15.0
+accelerate>=0.25.0
+
+# LoRA / PEFT pour fine-tuning efficace
+peft>=0.7.0
+
+# Unsloth pour fine-tuning rapide (optionnel mais recommandé)
+# Décommenter si sur Colab:
+# unsloth[colab-new] @ git+https://github.com/unslothai/unsloth.git
+
+# Monitoring
+wandb>=0.16.0
+tensorboard>=2.15.0
+
+# Utilitaires
+tqdm>=4.66.0
+sentencepiece>=0.1.99
+protobuf>=4.25.0

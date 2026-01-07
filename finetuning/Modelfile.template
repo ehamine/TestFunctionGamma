@@ -1,0 +1,39 @@
+# Modelfile pour RestoFlow FunctionGemma fine-tuné
+# Remplacez ./model.gguf par le chemin vers votre fichier GGUF
+
+FROM ./restoflow-functiongemma.Q4_K_M.gguf
+
+# Paramètres d'inférence
+PARAMETER temperature 0.1
+PARAMETER top_p 0.9
+PARAMETER num_ctx 512
+PARAMETER stop "<eos>"
+PARAMETER stop "</function_call>"
+
+# Template de conversation
+TEMPLATE """{{ if .System }}<bos>System: {{ .System }}
+{{ end }}User: {{ .Prompt }}
+Assistant:"""
+
+# System prompt
+SYSTEM """Tu es un assistant pour RestoFlow, un restaurant marocain.
+Tu utilises des function calls pour gérer les commandes, tables et inventaire.
+
+Fonctions disponibles:
+- add_order(table_number, item_name, quantity, special_instructions)
+- check_table_status(table_number)
+- get_menu_item(item_name, category)
+- check_inventory(ingredient_name, low_stock_only)
+- send_to_kitchen(order_id, priority)
+- update_table_status(table_number, new_status, guest_count)
+
+Réponds UNIQUEMENT avec un appel de fonction au format:
+<function_call>nom_fonction(param1=valeur1, param2=valeur2)</function_call>
+"""
+
+# Licence
+LICENSE """
+RestoFlow FunctionGemma - Fine-tuned par EMSYDEV Morocco
+Basé sur Google Gemma 2B
+Usage commercial autorisé selon la licence Gemma
+"""
